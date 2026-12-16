@@ -8,7 +8,7 @@ Construyo software con arquitectura limpia y lo reviso con mentalidad de atacant
 
 `San Miguel de Tucumán, Argentina` · `Ingeniería en Sistemas de Información — UTN`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=60A5FA)](https://linkedin.com/in/TU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=60A5FA)](https://www.linkedin.com/in/nestor-fabian-i%C3%B1igo-98a9a23a9/)
 [![Portfolio](https://img.shields.io/badge/NI__Systems-0F172A?style=for-the-badge&logo=netlify&logoColor=60A5FA)](https://nisystems-283.netlify.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=60A5FA)](https://github.com/nestorinigo)
 

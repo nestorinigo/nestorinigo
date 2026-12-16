@@ -32,7 +32,7 @@ Trabajo con dos miradas complementarias:
 | Área | Actividad |
 |---|---|
 | Pentesting | Práctica en laboratorios aislados (DockerLabs / VMs): reconocimiento, enumeración y explotación controlada. |
-| Web | Validación manual de vulnerabilidades OWASP Top 10 con Burk Suite y pruebas dirigidas. |
+| Web | Validación manual de vulnerabilidades OWASP Top 10 con Burp Suite y pruebas dirigidas. |
 | Sistemas | Automatización en Bash y hardening de entornos Linux. |
 | Herramientas | Desarrollo de utilidades en C#/.NET para apoyo a auditorías y tareas operativas. |
 

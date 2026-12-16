@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0F172A&height=120&section=header&text=NESTOR%20I%C3%91IGO&fontSize=38&fontColor=60A5FA&desc=Software%20Developer%20%7C%20Offensive%20Security&descAlignY=58&descColor=E2E8F0" width="100%" alt="Néstor Iñigo" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F172A&height=100&section=header&text=NESTOR%20I%C3%91IGO&fontSize=34&fontColor=60A5FA&textAlignY=50" width="100%" alt="Néstor Iñigo" />
 
 ### Software Developer · .NET / Web · Offensive Security
 

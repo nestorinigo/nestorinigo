@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0F172A&height=100&section=header&text=NESTOR%20I%C3%91IGO&fontSize=34&fontColor=60A5FA&textAlignY=50" width="100%" alt="Néstor Iñigo" />
+<img src="https://cdn.jsdelivr.net/gh/nestorinigo/nestorinigo@main/assets/header.svg" width="100%" alt="Néstor Iñigo — Software Developer · .NET / Web · Offensive Security" />
 
 ### Software Developer · .NET / Web · Offensive Security
 
@@ -13,6 +13,8 @@ Construyo software con arquitectura limpia y lo reviso con mentalidad de atacant
 [![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=60A5FA)](https://github.com/nestorinigo)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1200&color=60A5FA&center=true&vCenter=true&width=720&lines=Desarrollador%20.NET%20%7C%20Web;Pentesting%20en%20entornos%20aislados;Arquitectura%20limpia%20%26%20seguridad" alt="Enfoque actual" />
+
+`Actualmente aprendiendo:` Active Directory · OWASP Top 10 · Hardening en Linux
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 

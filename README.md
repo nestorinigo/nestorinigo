@@ -1,50 +1,87 @@
 <div align="center">
 
-# Néstor Iñigo · NI Systems
+# Néstor Fabián Iñigo
 
-**Full Stack Developer — Tucumán, Argentina**
+**Software Developer (.NET / Web) · Offensive Security & Pentesting**
 
-Interfaces web con carácter · Sistemas de escritorio .NET
+Construyo software con criterio de arquitectura limpia y lo miro con mentalidad de atacante:  
+enumerar, validar, explotar en laboratorio y remediar.
+
+`San Miguel de Tucumán, Argentina` · `Ingeniería en Sistemas de Información (UTN)`
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=60A5FA)](https://linkedin.com/in/TU-USUARIO)
+[![Portfolio](https://img.shields.io/badge/NI__Systems-0F172A?style=for-the-badge&logo=netlify&logoColor=60A5FA)](https://nisystems-283.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=60A5FA)](https://github.com/nestorinigo)
 
 </div>
 
 ---
 
-## Sobre mí
+## 🧭 Perfil
 
-Desarrollo productos digitales de punta a punta: desde catálogos y landing pages con identidad de marca hasta sistemas de escritorio para gestión y puntos de venta. Me importa tanto que funcione como que se vea bien.
+Desarrollador de aplicaciones de escritorio en **.NET/C#** y entornos web modernos, con enfoque creciente en **ciberseguridad ofensiva, análisis de vulnerabilidades y automatización en Linux**.
 
-- Web: interfaces responsivas, mobile-first, performance en equipos modestos
-- Desktop: aplicaciones .NET/WPF bajo arquitectura limpia
-- Trabajo desde Tucumán para clientes de todo el país
+- **Builder:** diseño de sistemas, APIs, datos y arquitectura mantenible.
+- **Breaker (en laboratorio):** enumeración, superficie de ataque, vulnerabilidades web y escalada de privilegios.
 
-## Stack
+---
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![WPF](https://img.shields.io/badge/WPF-0A0A0A?style=flat-square&logo=windows&logoColor=D4AF37)
-![EF Core](https://img.shields.io/badge/EF_Core-6C3DD3?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## 🎯 Enfoque actual
 
-## Proyectos
+- 🔐 Pentesting en entornos aislados (DockerLabs/VMs): reconocimiento, enumeración y explotación controlada.
+- 🕸️ Práctica sobre **OWASP Top 10** y validación manual de hallazgos.
+- 🐧 Automatización y hardening en Linux con Bash.
+- 🛠️ Herramientas propias en C#/.NET para apoyo a tareas de auditoría y operación.
 
-[![NF Joyas](https://github-readme-stats.vercel.app/api/pin/?username=nestorinigo&repo=nf-joyas&bg_color=141414&title_color=D4AF37&text_color=F5F1E8&icon_color=C9A84C&border_color=D4AF3733)](https://github.com/nestorinigo/nf-joyas)
+---
 
-## Stats
+## 🧰 Stack & Herramientas
 
-![Stats](https://github-readme-stats.vercel.app/api?username=nestorinigo&show_icons=true&count_private=true&bg_color=0A0A0A&title_color=D4AF37&text_color=F5F1E8&icon_color=C9A84C&border_color=D4AF3733&hide_border=false)
-![Lenguajes](https://github-readme-stats.vercel.app/api/top-langs/?username=nestorinigo&layout=compact&bg_color=0A0A0A&title_color=D4AF37&text_color=F5F1E8&border_color=D4AF3733)
+### Offensive Security & Sistemas
+![Linux](https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=60A5FA)
+![Bash](https://img.shields.io/badge/Bash-0F172A?style=flat-square&logo=gnubash&logoColor=60A5FA)
+![Nmap](https://img.shields.io/badge/Nmap-0F172A?style=flat-square&logoColor=60A5FA)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-0F172A?style=flat-square&logo=burpsuite&logoColor=60A5FA)
+![Metasploit](https://img.shields.io/badge/Metasploit-0F172A?style=flat-square&logo=metasploit&logoColor=60A5FA)
+![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=60A5FA)
+![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=60A5FA)
+
+### Desarrollo & Datos
+![C#](https://img.shields.io/badge/C%23-0F172A?style=flat-square&logo=csharp&logoColor=60A5FA)
+![.NET](https://img.shields.io/badge/.NET-0F172A?style=flat-square&logo=dotnet&logoColor=60A5FA)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=60A5FA)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=60A5FA)
+![SQLite](https://img.shields.io/badge/SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=60A5FA)
+![SQL Server](https://img.shields.io/badge/SQL_Server-0F172A?style=flat-square&logo=microsoftsqlserver&logoColor=60A5FA)
+
+---
+
+## 🚀 Proyectos destacados
+
+| Proyecto | Enfoque | Stack |
+|---|---|---|
+| [security-labs](https://github.com/nestorinigo/security-labs) | Writeups, notas y scripts de pentesting en entornos aislados. | Linux · Bash · Docker |
+| [nf-joyas](https://github.com/nestorinigo/nf-joyas) | Catálogo/landing web con identidad de marca (**repo privado**). | Web · JS · CSS |
+| [Portafolio NI Systems](https://nisystems-283.netlify.app/) | Sitio de presentación y trabajos seleccionados. | Web · Netlify |
+
+<!-- Si nf-joyas sigue privado, el enlace no será accesible para visitantes. Podés reemplazarlo por un link al deploy o quitarlo. -->
+
+---
+
+## 📊 Métricas
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nestorinigo&show_icons=true&count_private=true&bg_color=0F172A&title_color=3B82F6&text_color=E2E8F0&icon_color=60A5FA&border_color=1E293B" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nestorinigo&layout=compact&bg_color=0F172A&title_color=3B82F6&text_color=E2E8F0&border_color=1E293B" />
+
+</div>
 
 ---
 
 <div align="center">
 
-**NI Systems** — Diseño & desarrollo · [nisystems-283.netlify.app](https://nisystems-283.netlify.app/)
+**Abierto a oportunidades en desarrollo .NET / seguridad ofensiva (junior-trainee).**  
+[nestorinigo](https://github.com/nestorinigo) · [nisystems-283.netlify.app](https://nisystems-283.netlify.app/)
 
 </div>

@@ -1,6 +1,6 @@
 <div align="center">
 
-# Néstor Fabián Iñigo
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0F172A&height=120&section=header&text=NESTOR%20I%C3%91IGO&fontSize=38&fontColor=60A5FA&desc=Software%20Developer%20%7C%20Offensive%20Security&descAlignY=58&descColor=E2E8F0" width="100%" alt="Néstor Iñigo" />
 
 ### Software Developer · .NET / Web · Offensive Security
 
@@ -11,6 +11,8 @@ Construyo software con arquitectura limpia y lo reviso con mentalidad de atacant
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=60A5FA)](https://www.linkedin.com/in/nestor-fabian-i%C3%B1igo-98a9a23a9/)
 [![Portfolio](https://img.shields.io/badge/NI__Systems-0F172A?style=for-the-badge&logo=netlify&logoColor=60A5FA)](https://nisystems-283.netlify.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=60A5FA)](https://github.com/nestorinigo)
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1200&color=60A5FA&center=true&vCenter=true&width=720&lines=Desarrollador%20.NET%20%7C%20Web;Pentesting%20en%20entornos%20aislados;Arquitectura%20limpia%20%26%20seguridad" alt="Enfoque actual" />
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -37,6 +39,12 @@ Trabajo con dos miradas complementarias:
 | Herramientas | Desarrollo de utilidades en C#/.NET para apoyo a auditorías y tareas operativas. |
 
 ## Stack & herramientas
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,html,css,tailwind,sqlite,git,docker" alt="Stack principal" />
+
+</div>
 
 ### Seguridad ofensiva y sistemas
 
